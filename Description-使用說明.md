@@ -1,4 +1,4 @@
-【Description 使用說明】  [回到首頁](https://github.com/Barry23412/McSngbot/wiki/Home-%E9%A6%96%E9%A0%81)
+【Description 使用說明】  [回到首頁](https://github.com/Barry23412/McSngbot/wiki)
 ```腳色下線前請站在你想要掛機的位置(其實也可以使用/tpa /tpahere)
 1.請先用"記事本"開啟【config.json】文件(只要是文件編輯軟體都可以)
 2.請按照格式輸入資料，填寫完畢請務必記得儲存!!!
