@@ -1,6 +1,5 @@
 【Description 使用說明】  [回到首頁](https://github.com/Barry23412/McSngbot/wiki/Home-%E9%A6%96%E9%A0%81)
 ```腳色下線前請站在你想要掛機的位置(其實也可以使用/tpa /tpahere)
-
 1.請先用"記事本"開啟【config.json】文件(只要是文件編輯軟體都可以)
 2.請按照格式輸入資料，填寫完畢請務必記得儲存!!!
 3.開啟【McSngbot】程式 
@@ -49,13 +48,5 @@ settings.json 範例  true為【是】 false為【否】
 ```
 ```
 以上有任何問題請到 #:question:問題與討論:question: 來詢問我，或者私訊菘菘
-```
-```
-免責聲明:
-注意!!!   請勿作為商業用途，否則將不進行後續更新
-此程式不會回傳任何帳號密碼，只會回傳log，查看機器人是否運作正常
-如果認為有安全疑慮，有提供原始碼，自行編譯
-有任何Bug&建議，歡迎請到Github的issues，或者到DC伺服器回報&建議。
-本bot為開源bot(開放原始碼):https://github.com/Barry23412/McSngbot
 ```
 如果說明看不到，請往上滑即可
